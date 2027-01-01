@@ -69,7 +69,7 @@ class MyForm : Form // Создаём собственный класс на о�
         // Создание инструкции для игрока.
 
         Label labelInstruction = new Label(); // Создаём поясняющую надпись.
-        SetInitialParams(labelInstruction, 192, 410, 500, 50, "Сделайте ход (нажать на любую кнопку)");
+        SetInitialParams(labelInstruction, 192, 410, 500, 50, "Нажать на любую кнопку(камень ножницы бумага)");
         labelInstruction.TextAlign = ContentAlignment.MiddleCenter; // Выравниваем текст по центру.
 
         // Создание кнопки «Камень».
